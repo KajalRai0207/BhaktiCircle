@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :target {
+    scroll-margin-top: 96px;
+  }
+
+  body {
+    @apply bg-[#0a0a0a] font-sans text-gray-100 antialiased;
+  }
+}
